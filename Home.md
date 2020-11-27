@@ -2,4 +2,4 @@
 
 Bienvenidos a la Wiki de los Avengers
 
-### Instalación
+### 
